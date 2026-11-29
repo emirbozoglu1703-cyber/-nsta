@@ -86,7 +86,7 @@ def is_yap(hedef, komut, tohum):
     for deneme in range(3):
         try:
             img = buyut(uret(komut, tohum + deneme))
-            img.save(hedef)
+            img.save(hedef, quality=90)
             with kilit:
                 print(f"  ✓ {os.path.relpath(hedef, KOK)}", flush=True)
             return True
@@ -106,8 +106,8 @@ def main():
             continue
         os.makedirs(os.path.join(klasor, "gorseller"), exist_ok=True)
         for i, s in enumerate(paket["satirlar"]):
-            hedef = os.path.join(klasor, "gorseller", f"{i + 1:02d}.png")
-            if not os.path.exists(hedef):
+            hedef = os.path.join(klasor, "gorseller", f"{i + 1:02d}.jpg")
+            if not glob.glob(os.path.join(klasor, "gorseller", f"{i + 1:02d}.*")):
                 isler.append((hedef, sd_komutu(s["gorsel"]), int(paket["no"]) * 100 + i))
     print(f"{len(isler)} görsel üretilecek ({PARALEL} paralel, model {MODEL})", flush=True)
     with ThreadPoolExecutor(PARALEL) as ex:
