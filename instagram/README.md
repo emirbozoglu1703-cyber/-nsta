@@ -37,6 +37,14 @@ Her video klasörü: `videolar/NN_konu/`. İçindeki **`URETIM.md`** her şeyi s
    ```
    Çıktı: `cikti/01_buzlu-gol.mp4` ve `cikti/01_buzlu-gol_kapak.jpg`. Açıklama ve hashtagler `URETIM.md`'de.
 
+**Sesi ElevenLabs'ten otomatik üretmek:** `python3 instagram/seslendir.py 01 02 …` her videonun `ses.mp3`'ünü üretir.
+Varsayılan ses ElevenLabs'in hazır sesi Chris; kendi ses klonun olunca `SES_ID=<klon ID'n> python3 instagram/seslendir.py 01` ile
+senin sesinle üretir. API anahtarı bu ortamın ağ sırlarında durur, koda yazılmaz.
+
+**Altyazı zamanlaması:** ses varsa montaj ElevenLabs'in hizalama servisinden her kelimenin okunduğu anı alır
+(`hizalama.json`, kota harcamaz). Altyazıdaki kelime tam okunduğu anda sararır, sahne tam cümle başında değişir.
+Kendi kaydettiğin bir seste de çalışır. Hizalama alınamazsa sesteki duraklamalara göre böler.
+
 `ses.mp3` yokken aynı komut sessiz bir **önizleme** üretir; görsel eksikse yerine renkli yer tutucu koyar.
 `python3 instagram/montaj.py --hepsi` 10 videonun hepsini yapar.
 

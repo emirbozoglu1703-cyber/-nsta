@@ -97,6 +97,41 @@ def kelime_zamanlari(metin, bas, bit):
     return out
 
 
+def hizala(klasor, satirlar, ses):
+    """ElevenLabs forced alignment: kelime zamanları. hizalama.json'a saklanır.
+    Anahtar ortamın ağ sırlarından gelir; yoksa None döner (sessizlik yöntemine düşülür)."""
+    yol = os.path.join(klasor, "hizalama.json")
+    if os.path.exists(yol) and os.path.getmtime(yol) >= os.path.getmtime(ses):
+        return json.load(open(yol, encoding="utf-8"))
+    metin = "\n".join(etiketsiz(s["ses"]) for s in satirlar)
+    r = subprocess.run(["curl", "-sS", "-f", "-X", "POST", "https://api.elevenlabs.io/v1/forced-alignment",
+                        "-H", "xi-api-key: proxy-injected", "-F", f"file=@{ses}", "--form-string", f"text={metin}"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print("  hizalama alınamadı, sessizliklere göre bölünecek:", r.stderr.strip()[:120])
+        return None
+    veri = json.loads(r.stdout)
+    json.dump(veri, open(yol, "w", encoding="utf-8"), ensure_ascii=False)
+    return veri
+
+
+def hizadan_zamanlar(satirlar, hiza, toplam):
+    """Her satır için (başlangıç, bitiş) ve okunan kelimelerin zamanları."""
+    kelimeler = [w for w in hiza["words"] if w["text"].strip()]
+    satir_kel, i = [], 0
+    for s in satirlar:
+        n = len(etiketsiz(s["ses"]).split())
+        satir_kel.append(kelimeler[i:i + n])
+        i += n
+    zamanlar = []
+    for k, kel in enumerate(satir_kel):
+        bas = 0.0 if k == 0 else (satir_kel[k - 1][-1]["end"] + kel[0]["start"]) / 2 if kel and satir_kel[k - 1] else zamanlar[-1][1]
+        zamanlar.append([bas, None])
+    for k in range(len(zamanlar)):
+        zamanlar[k][1] = zamanlar[k + 1][0] if k + 1 < len(zamanlar) else toplam
+    return [tuple(z) for z in zamanlar], satir_kel
+
+
 # ---------------- çizim yardımcıları ----------------
 def konturlu(draw, xy, metin, f, dolgu, kontur, kalinlik, anchor="la"):
     draw.text(xy, metin, font=f, fill=dolgu, stroke_width=kalinlik, stroke_fill=kontur, anchor=anchor)
@@ -246,13 +281,19 @@ def montaj(klasor, cikti_dizin):
     satirlar = paket["satirlar"]
     ses = os.path.join(klasor, "ses.mp3")
     onizleme = not os.path.exists(ses)
+    okunan = None
     if onizleme:
         kel = sum(len(etiketsiz(s["ses"]).split()) for s in satirlar)
         toplam = kel / 2.5 + 0.4 * len(satirlar)
         zamanlar = satir_zamanlari(satirlar, toplam, [])
     else:
         toplam = sure(ses)
-        zamanlar = satir_zamanlari(satirlar, toplam, sessizlikler(ses))
+        hiza = hizala(klasor, satirlar, ses)
+        okunan = None
+        if hiza:
+            zamanlar, okunan = hizadan_zamanlar(satirlar, hiza, toplam)
+        else:
+            zamanlar = satir_zamanlari(satirlar, toplam, sessizlikler(ses))
     toplam += 0.6  # son kare biraz kalsın
 
     baslik = baslik_katmani(paket["kapak"])
@@ -261,7 +302,14 @@ def montaj(klasor, cikti_dizin):
         img, var = arka_plan(klasor, i + 1, s["ekran"])
         if not var:
             eksik.append(f"{i + 1:02d}")
-        kel = kelime_zamanlari(s["ekran"], *zamanlar[i])
+        ekran_kel = s["ekran"].split()
+        if not onizleme and okunan and len(okunan[i]) == len(ekran_kel):
+            # Ekrandaki kelimeler okunanlarla birebir: her kelime tam okunduğu anda sararır.
+            kel = [(e, o["start"], o["end"]) for e, o in zip(ekran_kel, okunan[i])]
+        elif not onizleme and okunan and okunan[i]:
+            kel = kelime_zamanlari(s["ekran"], okunan[i][0]["start"], okunan[i][-1]["end"] + 0.25)
+        else:
+            kel = kelime_zamanlari(s["ekran"], *zamanlar[i])
         sahneler.append((img, kel))
 
     os.makedirs(cikti_dizin, exist_ok=True)
