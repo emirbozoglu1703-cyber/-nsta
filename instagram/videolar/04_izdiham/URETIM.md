@@ -73,7 +73,7 @@ side view of a crowd surging like a wave, a friendly young adult with short dark
 **06.png**: _Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru._
 
 ```text
-top-down view of a cartoon young man in a mustard-yellow hoodie lying on his side on cobblestones in fetal position, knees bent up to his chest, both hands covering the back of his head, shoes of a crowd around him. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+dramatic ground-level view of many cartoon legs and shoes of a pushing crowd on a city street at night, a single shaft of light, tense mood, no faces. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **07.png**: _Ve bağırarak enerjini harcama. Nefesini sakla, sakin kal._

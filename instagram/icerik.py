@@ -174,7 +174,7 @@ VIDEOLAR = [
               f"side view of a crowd surging like a wave, {KARAKTER} swaying with the wave, then stepping sideways"),
             S("Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru.",
               "[urgent] Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru.",
-              "top-down view of a cartoon young man in a mustard-yellow hoodie lying on his side on cobblestones in fetal position, knees bent up to his chest, both hands covering the back of his head, shoes of a crowd around him"),
+              "dramatic ground-level view of many cartoon legs and shoes of a pushing crowd on a city street at night, a single shaft of light, tense mood, no faces"),
             S("Ve bağırarak enerjini harcama. Nefesini sakla, sakin kal.",
               "Ve bağırarak enerjini harcama. [calm] Nefesini sakla, sakin kal.",
               f"{KARAKTER} with eyes closed breathing calmly inside a crowd, a soft glowing aura of calm around them"),
