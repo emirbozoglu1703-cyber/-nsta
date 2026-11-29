@@ -259,7 +259,7 @@ VIDEOLAR = [
               "a yellow cup-shaped airplane oxygen mask with elastic strap and small clear plastic bag hanging from a thin tube under the cabin ceiling, close-up"),
             S("Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
               "Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
-              "white passenger jet airliner descending through clouds toward green land below, side view, wide shot"),
+              "a big white commercial airplane with two jet engines and wings, flying low just below the clouds over green fields, nose tilted down, landing approach"),
             S("Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder.",
               "[warmly] Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder.",
               f"{KARAKTER} and the child relaxed in the cabin after landing, giving a thumbs up, window showing a sunny runway"),

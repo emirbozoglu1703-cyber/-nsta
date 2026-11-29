@@ -79,7 +79,7 @@ a yellow cup-shaped airplane oxygen mask with elastic strap and small clear plas
 **07.png**: _Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir._
 
 ```text
-white passenger jet airliner descending through clouds toward green land below, side view, wide shot. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a big white commercial airplane with two jet engines and wings, flying low just below the clouds over green fields, nose tilted down, landing approach. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **08.png**: _Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder._
