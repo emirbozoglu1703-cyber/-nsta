@@ -1,0 +1,109 @@
+{
+  "no": "02",
+  "slug": "suya-dusen-araba",
+  "kapak": {
+    "ust": "ARABAN SUYA DÜŞTÜ!",
+    "ana": "KAPIYI DEĞİL CAMI AÇ",
+    "serit": "İLK 1 DAKİKA"
+  },
+  "satirlar": [
+    {
+      "ekran": "Araban köprüden suya düştü. Çoğu insan ilk iş kapıyı açmaya çalışır. Bu bir hata!",
+      "ses": "[nervous] Araban köprüden suya düştü. Çoğu insan ilk iş kapıyı açmaya çalışır. [shouting] Bu bir hata!",
+      "gorsel": "a small car falling from a bridge into a river, big splash, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans visible inside through the window, dramatic angle"
+    },
+    {
+      "ekran": "Dışarıdaki su kapıyı bastırır. Araba battıkça kapıyı açmak neredeyse imkânsız olur.",
+      "ses": "Dışarıdaki su kapıyı bastırır. Araba battıkça kapıyı açmak neredeyse imkânsız olur.",
+      "gorsel": "cutaway view of a car door underwater with huge blue arrows of water pressure pushing on it, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans pushing the door in vain"
+    },
+    {
+      "ekran": "Araba ilk bir dakika kadar suyun üstünde kalır. Kurtuluş şansın tam bu süre.",
+      "ses": "Araba ilk bir dakika kadar suyun üstünde kalır. [serious] Kurtuluş şansın tam bu süre.",
+      "gorsel": "a car floating on a river surface, nose tilting down, a large glowing stopwatch hologram above it"
+    },
+    {
+      "ekran": "Sırayla dört adım: Kemer, Cam, Çocuk, Çık.",
+      "ses": "Sırayla dört adım: Kemer... Cam... Çocuk... Çık.",
+      "gorsel": "four simple glowing 3D icons in a row: a seatbelt buckle, a car window, a small child, an exit arrow, dark blue water background"
+    },
+    {
+      "ekran": "Kemerini çöz. Camı hemen aç; elektrik kesilmeden cam iner.",
+      "ses": "Kemerini çöz. Camı hemen aç; elektrik kesilmeden cam iner.",
+      "gorsel": "close-up inside the car, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans unbuckling the seatbelt with one hand and pressing the window button, water at the door line"
+    },
+    {
+      "ekran": "İnmiyorsa cam kırıcıyla yan camın köşesine vur. Ön cam kırılmaz, yan camı seç.",
+      "ses": "İnmiyorsa cam kırıcıyla yan camın köşesine vur. Ön cam kırılmaz, yan camı seç.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans striking the corner of a side car window with a small red emergency window breaker tool, glass cracking"
+    },
+    {
+      "ekran": "Önce çocuklar camdan çıkar, sonra sen. Arabanın tavanına değil, kıyıya yüz.",
+      "ses": "Önce çocuklar camdan çıkar, sonra sen. Arabanın tavanına değil, kıyıya yüz.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans helping a child climb out through the open side window of a floating car, then swimming toward a grassy riverbank"
+    },
+    {
+      "ekran": "Arabanda cam kırıcı var mı? Bu videoyu kaydet, araba kullanan birine gönder.",
+      "ses": "[warmly] Arabanda cam kırıcı var mı? Bu videoyu kaydet, araba kullanan birine gönder.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans safe on the riverbank wrapped in a towel, holding a small red window breaker tool up to the camera"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Araban suya düştü… Kapıyı açmaya çalışma! Su kapıyı bastırır, açılmaz 🚗🌊\n\nAraba ilk 1 dakika kadar yüzer. Sırayla: Kemer, Cam, Çocuk, Çık. Cam inmezse cam kırıcıyla yan camın köşesine vur; ön cam kırılmaz 🔨\n\nArabanda cam kırıcı var mı? Yorumlara yaz! 👇\nAraba kullanan herkese gönder. 🔁",
+    "hashtagler": [
+      "hayattakalma",
+      "araba",
+      "trafik",
+      "ilginçbilgiler",
+      "neyapmalısın"
+    ],
+    "yorum": "Kemer, Cam, Çocuk, Çık. Bu sırayı kaç kişi biliyordu?"
+  },
+  "kaynaklar": [
+    "Prof. Gordon Giesbrecht: batan araçtan kurtulma (Kemer-Cam-Çocuk-Çık / Seatbelts, Windows, Children, Out)",
+    "Minnesota Üniversitesi ve Manitoba Üniversitesi suya batan araç deneyleri"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "a small car falling from a bridge into a river, big splash, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans visible inside through the window, dramatic angle. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "cutaway view of a car door underwater with huge blue arrows of water pressure pushing on it, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans pushing the door in vain. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "a car floating on a river surface, nose tilting down, a large glowing stopwatch hologram above it. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "four simple glowing 3D icons in a row: a seatbelt buckle, a car window, a small child, an exit arrow, dark blue water background. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "close-up inside the car, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans unbuckling the seatbelt with one hand and pressing the window button, water at the door line. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans striking the corner of a side car window with a small red emergency window breaker tool, glass cracking. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans helping a child climb out through the open side window of a floating car, then swimming toward a grassy riverbank. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans safe on the riverbank wrapped in a towel, holding a small red window breaker tool up to the camera. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}

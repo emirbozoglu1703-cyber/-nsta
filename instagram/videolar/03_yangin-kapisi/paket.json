@@ -1,0 +1,109 @@
+{
+  "no": "03",
+  "slug": "yangin-kapisi",
+  "kapak": {
+    "ust": "DUMAN KOKUSU!",
+    "ana": "KAPIYI HEMEN AÇMA",
+    "serit": "ÖNCE ELİNİN TERSİYLE DOKUN"
+  },
+  "satirlar": [
+    {
+      "ekran": "Gece duman kokusuyla uyandın. Kapıyı açmak üzeresin... Dur!",
+      "ses": "[whispers] Gece duman kokusuyla uyandın. Kapıyı açmak üzeresin... [shouting] Dur!",
+      "gorsel": "dark bedroom at night, thin smoke under the bedroom door, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in pajamas reaching for the door handle, orange glow at the door gap"
+    },
+    {
+      "ekran": "Kapının arkasında yangın olabilir. Kapıyı açınca içeri giren hava ateşi büyütür.",
+      "ses": "Kapının arkasında yangın olabilir. Kapıyı açınca içeri giren hava ateşi büyütür.",
+      "gorsel": "cutaway view of a house hallway with fire behind a closed bedroom door, glowing air flow arrows showing oxygen feeding the flames"
+    },
+    {
+      "ekran": "Önce elinin tersiyle kapıya, sonra kapı koluna dokun. Avucun sağlam kalsın.",
+      "ses": "Önce elinin tersiyle kapıya, sonra kapı koluna dokun. Avucun sağlam kalsın.",
+      "gorsel": "close-up of a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans touching a wooden door carefully with the back of the hand, then the metal handle, tense expression"
+    },
+    {
+      "ekran": "Kapı sıcaksa açma. Kapının altını ıslak havluyla kapat, pencereden yardım iste.",
+      "ses": "[serious] Kapı sıcaksa açma. Kapının altını ıslak havluyla kapat, pencereden yardım iste.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans pushing a wet towel into the gap under a door, then waving a light-colored cloth from an open window at night"
+    },
+    {
+      "ekran": "Kapı soğuksa yavaşça arala, omzunla arkasından tut.",
+      "ses": "Kapı soğuksa yavaşça arala, omzunla arkasından tut.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans bracing a door with the shoulder and opening it just a crack, peeking carefully into a dim hallway"
+    },
+    {
+      "ekran": "Duman varsa eğil, gerekirse emekle. Sıcak duman tavana çıkar, temiz hava yere yakındır.",
+      "ses": "Duman varsa eğil, gerekirse emekle. Sıcak duman tavana çıkar, temiz hava yere yakındır.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans crawling low on the floor of a hallway under a thick layer of gray smoke near the ceiling, exit sign glowing ahead"
+    },
+    {
+      "ekran": "Yangında hayatını kaybedenlerin çoğu alevden değil, dumandan etkilenir.",
+      "ses": "[sad] Yangında hayatını kaybedenlerin çoğu alevden değil, dumandan etkilenir.",
+      "gorsel": "a smoke detector on a ceiling with a red light blinking, gray smoke drifting toward it, dramatic close-up"
+    },
+    {
+      "ekran": "Evinde duman dedektörü var mı? Yorumlara yaz, olmayan arkadaşını etiketle.",
+      "ses": "[warmly] Evinde duman dedektörü var mı? Yorumlara yaz, olmayan arkadaşını etiketle.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans standing on a small ladder installing a white smoke detector on the ceiling of a cozy living room, thumbs up"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Gece duman kokusuyla uyandın… Kapıyı hemen açma! 🔥🚪\n\nÖnce elinin tersiyle kapıya ve kapı koluna dokun. Sıcaksa açma: kapının altını ıslak havluyla kapat, pencereden yardım iste. Soğuksa yavaşça arala. Duman varsa eğil, emekle: temiz hava yere yakındır 💨\n\nEvinde duman dedektörü var mı? Yorumlara yaz! 👇\nAilene ve ev arkadaşına gönder. 🔁",
+    "hashtagler": [
+      "yangın",
+      "hayattakalma",
+      "güvenlik",
+      "ilginçbilgiler",
+      "neyapmalısın"
+    ],
+    "yorum": "Kapıya elinin tersiyle dokunmayı daha önce duymuş muydun?"
+  },
+  "kaynaklar": [
+    "İtfaiye ve AFAD yangın güvenliği önerileri (kapıyı yoklama, alçakta kalma, kapı altını kapatma)",
+    "ABD Ulusal Yangından Korunma Derneği (NFPA): yangın ölümlerinin çoğu dumandan"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "dark bedroom at night, thin smoke under the bedroom door, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in pajamas reaching for the door handle, orange glow at the door gap. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "cutaway view of a house hallway with fire behind a closed bedroom door, glowing air flow arrows showing oxygen feeding the flames. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "close-up of a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans touching a wooden door carefully with the back of the hand, then the metal handle, tense expression. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans pushing a wet towel into the gap under a door, then waving a light-colored cloth from an open window at night. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans bracing a door with the shoulder and opening it just a crack, peeking carefully into a dim hallway. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans crawling low on the floor of a hallway under a thick layer of gray smoke near the ceiling, exit sign glowing ahead. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "a smoke detector on a ceiling with a red light blinking, gray smoke drifting toward it, dramatic close-up. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans standing on a small ladder installing a white smoke detector on the ceiling of a cozy living room, thumbs up. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}

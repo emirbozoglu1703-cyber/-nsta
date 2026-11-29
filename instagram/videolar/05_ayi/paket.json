@@ -1,0 +1,109 @@
+{
+  "no": "05",
+  "slug": "ayi",
+  "kapak": {
+    "ust": "AYI KARŞINDA!",
+    "ana": "SAKIN KOŞMA!",
+    "serit": "ORMANDA HAYATTA KAL"
+  },
+  "satirlar": [
+    {
+      "ekran": "Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. Sakın!",
+      "ses": "[whispers] Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. [shouting] Sakın!",
+      "gorsel": "forest trail, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with a backpack frozen in place, a large brown bear standing on the path ahead, misty pine forest"
+    },
+    {
+      "ekran": "Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir.",
+      "ses": "Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir.",
+      "gorsel": "a brown bear running fast through a forest with motion blur, a glowing speedometer showing about 50 km/h"
+    },
+    {
+      "ekran": "Ağaca tırmanmak da kurtarmaz; ayılar iyi tırmanır.",
+      "ses": "Ağaca tırmanmak da kurtarmaz; ayılar iyi tırmanır.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans clinging halfway up a pine tree, a brown bear standing on its hind legs at the trunk looking up, comic tension"
+    },
+    {
+      "ekran": "Dur, sakin ve kalın bir sesle konuş. Ayıya insan olduğunu belli et.",
+      "ses": "[calm] Dur, sakin ve kalın bir sesle konuş. Ayıya insan olduğunu belli et.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans standing still with open hands, speaking calmly toward a curious brown bear at a distance, soft forest light"
+    },
+    {
+      "ekran": "Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
+      "ses": "Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans stepping slowly backward and sideways on a forest trail, facing a brown bear, glowing footprints showing the path"
+    },
+    {
+      "ekran": "Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı.",
+      "ses": "Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans raising arms wide holding the backpack overhead to look bigger, a can of bear spray on the belt"
+    },
+    {
+      "ekran": "Boz ayı saldırırsa yüz üstü yat, ellerini enseye kenetle, çantan sırtını korusun.",
+      "ses": "[urgent] Boz ayı saldırırsa yüz üstü yat, ellerini enseye kenetle, çantan sırtını korusun.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying face down on the forest floor with hands locked behind the neck, backpack covering the back, bear sniffing nearby"
+    },
+    {
+      "ekran": "Türkiye'de boz ayılar özellikle Karadeniz ve Doğu Anadolu ormanlarında yaşar. Sen olsan ne yapardın?",
+      "ses": "Türkiye'de boz ayılar özellikle Karadeniz ve Doğu Anadolu ormanlarında yaşar. [curious] Sen olsan ne yapardın?",
+      "gorsel": "aerial view of lush green Black Sea mountain forests with mist, a brown bear walking peacefully on a ridge at sunrise"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Ormanda karşına bir boz ayı çıktı… Sakın koşma! 🐻\n\nBoz ayı saatte 50 km'ye yakın koşabilir, ağaca da tırmanır. Dur, sakin konuş, yüzün ona dönük yavaşça geri çekil, yaklaşırsa kendini büyük göster. Saldırırsa yüz üstü yat, ellerini enseye kenetle 🎒\n\nSen olsan ne yapardın? Yorumlara yaz! 👇\nKampa, yaylaya giden arkadaşına gönder. 🔁",
+    "hashtagler": [
+      "hayattakalma",
+      "doğa",
+      "karadeniz",
+      "ilginçbilgiler",
+      "neyapmalısın"
+    ],
+    "yorum": "Yaylada ayı gören var mı? Hikâyeni yaz 👇"
+  },
+  "kaynaklar": [
+    "ABD Ulusal Park Servisi (NPS) ayı güvenliği rehberi: koşma, sakin konuş, boz ayı saldırısında yüz üstü yat",
+    "Türkiye boz ayı yayılışı: Karadeniz ve Doğu Anadolu ormanları (Doğa Koruma ve Milli Parklar)"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "forest trail, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with a backpack frozen in place, a large brown bear standing on the path ahead, misty pine forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "a brown bear running fast through a forest with motion blur, a glowing speedometer showing about 50 km/h. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans clinging halfway up a pine tree, a brown bear standing on its hind legs at the trunk looking up, comic tension. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans standing still with open hands, speaking calmly toward a curious brown bear at a distance, soft forest light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans stepping slowly backward and sideways on a forest trail, facing a brown bear, glowing footprints showing the path. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans raising arms wide holding the backpack overhead to look bigger, a can of bear spray on the belt. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying face down on the forest floor with hands locked behind the neck, backpack covering the back, bear sniffing nearby. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "aerial view of lush green Black Sea mountain forests with mist, a brown bear walking peacefully on a ridge at sunrise. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}

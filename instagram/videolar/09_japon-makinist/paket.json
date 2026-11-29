@@ -1,0 +1,109 @@
+{
+  "no": "09",
+  "slug": "japon-makinist",
+  "kapak": {
+    "ust": "NEDEN BOŞLUĞU",
+    "ana": "PARMAKLA GÖSTERİP BAĞIRIYOR?",
+    "serit": "JAPON TREN SIRRI"
+  },
+  "satirlar": [
+    {
+      "ekran": "Japonya'da bir tren makinisti sinyali parmağıyla gösterip yüksek sesle bağırıyor. Delirmedi.",
+      "ses": "Japonya'da bir tren makinisti sinyali parmağıyla gösterip yüksek sesle bağırıyor. [laughs] Delirmedi.",
+      "gorsel": "a Japanese train driver in a neat uniform and white gloves pointing firmly at a green signal light from the cab, speaking out loud"
+    },
+    {
+      "ekran": "Bunun adı şisa kanko: göster ve söyle.",
+      "ses": "Bunun adı şisa kanko: göster ve söyle.",
+      "gorsel": "a Tokyo train platform at dusk with a modern commuter train, a station worker pointing along the platform edge, soft neon lights"
+    },
+    {
+      "ekran": "Beyin tekrar eden işlerde otomatik pilota geçer. Bakarsın ama görmezsin.",
+      "ses": "Beyin tekrar eden işlerde otomatik pilota geçer. [whispers] Bakarsın ama görmezsin.",
+      "gorsel": "stylized glowing brain with a small autopilot switch turned on, floating in front of a blurry train track"
+    },
+    {
+      "ekran": "Parmakla göstermek gözü, yüksek sesle söylemek ağzı ve kulağı işe katar. Dikkat uyanık kalır.",
+      "ses": "Parmakla göstermek gözü, yüksek sesle söylemek ağzı ve kulağı işe katar. Dikkat uyanık kalır.",
+      "gorsel": "a glowing brain with three bright paths lighting up from the eye, the mouth and the ear, connected to a pointing hand"
+    },
+    {
+      "ekran": "Japon demiryolu araştırmasında bu yöntemle hataların yaklaşık yüzde 85 azaldığı ölçüldü.",
+      "ses": "Japon demiryolu araştırmasında bu yöntemle hataların yaklaşık yüzde seksen beş azaldığı ölçüldü.",
+      "gorsel": "a simple glowing bar chart in front of a bullet train, one tall red bar shrinking to a small green bar, clean infographic style without text"
+    },
+    {
+      "ekran": "Tokyo'da peron görevlileri her kalkıştan önce kapıları ve boşluğu böyle kontrol eder.",
+      "ses": "Tokyo'da peron görevlileri her kalkıştan önce kapıları ve boşluğu böyle kontrol eder.",
+      "gorsel": "a station attendant on a Tokyo platform pointing down the length of a train with closed doors, other passengers waiting calmly"
+    },
+    {
+      "ekran": "Sen de evden çıkarken dene: ocağı göster, 'Kapalı!' de. Bir daha 'kapattım mı?' diye dönmezsin.",
+      "ses": "Sen de evden çıkarken dene: ocağı göster, kapalı de. [laughs] Bir daha kapattım mı diye dönmezsin.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a cozy kitchen pointing firmly at a turned-off stove knob while saying something out loud, keys in the other hand"
+    },
+    {
+      "ekran": "Bir hafta dene ve yorumlara yaz.",
+      "ses": "[warmly] Bir hafta dene ve yorumlara yaz.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans walking out of the apartment door with a confident smile, pointing back at the locked door"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Japon makinistler neden boşluğu parmakla gösterip bağırıyor? 🇯🇵🚄\n\nAdı şisa kanko: göster ve söyle. Beyin tekrar eden işlerde otomatik pilota geçer; parmakla göstermek ve sesli söylemek dikkati uyandırır. Japon demiryolu araştırmasında hataların yaklaşık yüzde 85 azaldığı ölçüldü 👉\n\nEvden çıkarken ocağı gösterip \"Kapalı!\" de. Bir hafta dene, yorumlara yaz! 👇\n\"Kapattım mı?\" diye hep geri dönen arkadaşına gönder. 🔁",
+    "hashtagler": [
+      "japonya",
+      "ilginçbilgiler",
+      "bunubiliyormuydun",
+      "psikoloji",
+      "merak"
+    ],
+    "yorum": "Sen de evden çıkınca \"ocağı kapattım mı?\" diye geri dönenlerden misin?"
+  },
+  "kaynaklar": [
+    "Shisa kanko (göster ve söyle), Japon demiryolları güvenlik yöntemi",
+    "Japonya Demiryolu Teknik Araştırma Enstitüsü (RTRI), 1994: hatalarda yaklaşık %85 azalma"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "a Japanese train driver in a neat uniform and white gloves pointing firmly at a green signal light from the cab, speaking out loud. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "a Tokyo train platform at dusk with a modern commuter train, a station worker pointing along the platform edge, soft neon lights. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "stylized glowing brain with a small autopilot switch turned on, floating in front of a blurry train track. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "a glowing brain with three bright paths lighting up from the eye, the mouth and the ear, connected to a pointing hand. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "a simple glowing bar chart in front of a bullet train, one tall red bar shrinking to a small green bar, clean infographic style without text. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "a station attendant on a Tokyo platform pointing down the length of a train with closed doors, other passengers waiting calmly. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a cozy kitchen pointing firmly at a turned-off stove knob while saying something out loud, keys in the other hand. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans walking out of the apartment door with a confident smile, pointing back at the locked door. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}

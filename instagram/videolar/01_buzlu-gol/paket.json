@@ -1,0 +1,109 @@
+{
+  "no": "01",
+  "slug": "buzlu-gol",
+  "kapak": {
+    "ust": "BUZ KIRILDI!",
+    "ana": "İLK DAKİKA ÇIRPINMA",
+    "serit": "1-10-1 KURALI"
+  },
+  "satirlar": [
+    {
+      "ekran": "Buz kırıldı ve kendini buz gibi suyun içinde buldun. İlk dakika seni öldüren soğuk değil, panik!",
+      "ses": "[nervous] Buz kırıldı ve kendini buz gibi suyun içinde buldun. [shouting] İlk dakika seni öldüren soğuk değil, panik!",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans breaking through thin ice on a frozen lake, splash of icy water, shocked face, winter forest"
+    },
+    {
+      "ekran": "Bunun için tek bir kuralı aklına yaz: 1-10-1.",
+      "ses": "Bunun için tek bir kuralı aklına yaz: bir, on, bir.",
+      "gorsel": "three large glowing ice-blue numbers floating above a frozen lake, 1 10 1 shapes made of ice blocks, dramatic light"
+    },
+    {
+      "ekran": "1 dakika: soğuk su şokuyla nefesin kesilir. Çırpınma, sadece nefesini kontrol et.",
+      "ses": "[whispers] Bir dakika... soğuk su şokuyla nefesin kesilir. [calm] Çırpınma, sadece nefesini kontrol et.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in icy water up to the chest, eyes closed, slowly breathing, visible breath vapor, calm focus"
+    },
+    {
+      "ekran": "10 dakika: kasların hâlâ çalışıyor. Düştüğün yöne dön, çünkü oradaki buz seni taşımıştı.",
+      "ses": "On dakika: kasların hâlâ çalışıyor. Düştüğün yöne dön, çünkü oradaki buz seni taşımıştı.",
+      "gorsel": "top-down view of a hole in lake ice, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans turning in the water toward the side they came from, a glowing arrow-shaped light on the ice"
+    },
+    {
+      "ekran": "Kollarını buzun üstüne yay, bacaklarınla tekmele ve karnının üstünde kayarak çık.",
+      "ses": "Kollarını buzun üstüne yay, bacaklarınla tekmele ve karnının üstünde kayarak çık.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with forearms flat on the ice edge, kicking legs like swimming, sliding out of the hole on the belly"
+    },
+    {
+      "ekran": "Çıkınca ayağa kalkma! Ağırlığını yaymak için yuvarlanarak kıyıya uzaklaş.",
+      "ses": "[urgent] Çıkınca ayağa kalkma! Ağırlığını yaymak için yuvarlanarak kıyıya uzaklaş.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans rolling sideways across the frozen lake away from the broken hole, cracks behind, shore with pine trees ahead"
+    },
+    {
+      "ekran": "1 saat: çıkamazsan kollarını buza yasla, kıpırdama. Islak kolların buza yapışıp seni tutabilir.",
+      "ses": "Bir saat: çıkamazsan kollarını buza yasla, kıpırdama. Islak kolların buza yapışıp seni tutabilir.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans resting forearms on the ice edge, staying still, frost forming on sleeves, rescuers with a rope arriving in the distance"
+    },
+    {
+      "ekran": "Sence en zoru hangisi: ilk dakikada sakin kalmak mı, buzdan çıkmak mı?",
+      "ses": "[curious] Sence en zoru hangisi: ilk dakikada sakin kalmak mı, buzdan çıkmak mı?",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans wrapped in a warm blanket by a campfire on the snowy shore, holding a hot drink, relieved smile"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Buz kırıldı, su buz gibi… İlk dakikada seni öldüren soğuk değil, panik! 🥶\n\n1-10-1 kuralı: 1 dakika nefesini kontrol et, 10 dakikada düştüğün yöne dön ve karnının üstünde kayarak çık, çıkınca ayağa kalkma, yuvarlan. Çıkamazsan kollarını buza yasla: yaklaşık 1 saat bilincin yerinde kalabilir 🧊\n\nSence en zoru hangisi: sakin kalmak mı, buzdan çıkmak mı? Yorumlara yaz! 👇\nKışın gölde kaymayı seven o arkadaşına gönder. 🔁",
+    "hashtagler": [
+      "hayattakalma",
+      "buz",
+      "kış",
+      "ilginçbilgiler",
+      "neyapmalısın"
+    ],
+    "yorum": "Sen olsan ilk ne yapardın: bağırmak mı, çıkmaya çalışmak mı?"
+  },
+  "kaynaklar": [
+    "Prof. Gordon Giesbrecht, Manitoba Üniversitesi: 1-10-1 soğuk su kuralı",
+    "ABD Ulusal Hava Servisi (NWS) Soğuk Su Güvenliği sayfası"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans breaking through thin ice on a frozen lake, splash of icy water, shocked face, winter forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "three large glowing ice-blue numbers floating above a frozen lake, 1 10 1 shapes made of ice blocks, dramatic light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in icy water up to the chest, eyes closed, slowly breathing, visible breath vapor, calm focus. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "top-down view of a hole in lake ice, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans turning in the water toward the side they came from, a glowing arrow-shaped light on the ice. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with forearms flat on the ice edge, kicking legs like swimming, sliding out of the hole on the belly. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans rolling sideways across the frozen lake away from the broken hole, cracks behind, shore with pine trees ahead. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans resting forearms on the ice edge, staying still, frost forming on sleeves, rescuers with a rope arriving in the distance. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans wrapped in a warm blanket by a campfire on the snowy shore, holding a hot drink, relieved smile. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}

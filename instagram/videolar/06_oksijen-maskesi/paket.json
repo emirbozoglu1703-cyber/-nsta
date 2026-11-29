@@ -1,0 +1,109 @@
+{
+  "no": "06",
+  "slug": "oksijen-maskesi",
+  "kapak": {
+    "ust": "MASKELER DÜŞTÜ!",
+    "ana": "NEDEN ÖNCE KENDİNE?",
+    "serit": "30 SANİYEN OLABİLİR"
+  },
+  "satirlar": [
+    {
+      "ekran": "Uçakta basınç düştü, maskeler önüne düştü. Yanında çocuğun var. Önce kime takarsın?",
+      "ses": "[nervous] Uçakta basınç düştü, maskeler önüne düştü. Yanında çocuğun var. [curious] Önce kime takarsın?",
+      "gorsel": "airplane cabin with yellow oxygen masks dropped from the ceiling, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans sitting next to a small child, alarmed faces"
+    },
+    {
+      "ekran": "Anons hep aynı: önce kendinize. Bu bencillik değil, matematik.",
+      "ses": "Anons hep aynı: önce kendinize. [serious] Bu bencillik değil, matematik.",
+      "gorsel": "a flight attendant in a simple uniform demonstrating putting an oxygen mask on herself, soft cabin lighting"
+    },
+    {
+      "ekran": "On bir kilometre yükseklikte bilincin otuz saniye ile bir dakika arasında bulanabilir.",
+      "ses": "On bir kilometre yükseklikte bilincin otuz saniye ile bir dakika arasında bulanabilir.",
+      "gorsel": "airplane flying high above clouds with a glowing altitude marker of 11 km and a large stopwatch counting 30 to 60 seconds"
+    },
+    {
+      "ekran": "En tehlikelisi şu: bunu fark etmezsin. Kendini iyi hissedersin ama parmakların maskeyi takamaz.",
+      "ses": "[whispers] En tehlikelisi şu: bunu fark etmezsin. Kendini iyi hissedersin ama parmakların maskeyi takamaz.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans smiling dizzily with blurred vision effect, fingers fumbling with the yellow oxygen mask strap"
+    },
+    {
+      "ekran": "Önce çocuğa uğraşırsan ikiniz de bayılabilirsiniz. Önce sen takarsan, sonra ona rahatça yardım edersin.",
+      "ses": "Önce çocuğa uğraşırsan ikiniz de bayılabilirsiniz. Önce sen takarsan, sonra ona rahatça yardım edersin.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans wearing an oxygen mask, calmly placing a mask on a small child's face, both looking safe"
+    },
+    {
+      "ekran": "Torba şişmeyebilir; oksijen yine de gelir. Maskeyi çek, ağzını ve burnunu kapat, normal nefes al.",
+      "ses": "Torba şişmeyebilir; oksijen yine de gelir. Maskeyi çek, ağzını ve burnunu kapat, normal nefes al.",
+      "gorsel": "close-up of a yellow airplane oxygen mask with a flat uninflated bag, gentle glowing particles showing oxygen flowing"
+    },
+    {
+      "ekran": "Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
+      "ses": "Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
+      "gorsel": "airplane descending steeply but controlled through clouds toward a lower altitude, pilots in the cockpit wearing masks"
+    },
+    {
+      "ekran": "Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder.",
+      "ses": "[warmly] Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder.",
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans and the child relaxed in the cabin after landing, giving a thumbs up, window showing a sunny runway"
+    }
+  ],
+  "instagram": {
+    "aciklama": "Maskeler düştü, yanında çocuğun var… Önce kime takarsın? ✈️\n\nYaklaşık 11 km yükseklikte bilincin 30 saniye ile 1 dakika arasında bulanabilir, üstelik fark etmezsin bile. Önce kendine takarsan çocuğuna rahatça yardım edersin. Torba şişmese de oksijen gelir 😮‍💨\n\nBunu biliyor muydun? Yorumlara yaz! 👇\nUçağa binecek arkadaşına gönder. 🔁",
+    "hashtagler": [
+      "uçak",
+      "havacılık",
+      "hayattakalma",
+      "ilginçbilgiler",
+      "neyapmalısın"
+    ],
+    "yorum": "Uçakta anonsu hiç dikkatle dinliyor musun?"
+  },
+  "kaynaklar": [
+    "FAA: Yararlı bilinç süresi (Time of Useful Consciousness), 35.000 ft için yaklaşık 30-60 saniye",
+    "Havayolu kabin güvenlik anonsları: önce kendi maskenizi takın; torba şişmeyebilir"
+  ],
+  "tarz": "3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark",
+  "sahneler": [
+    {
+      "no": 1,
+      "dosya": "gorseller/01.png",
+      "komut": "airplane cabin with yellow oxygen masks dropped from the ceiling, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans sitting next to a small child, alarmed faces. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 2,
+      "dosya": "gorseller/02.png",
+      "komut": "a flight attendant in a simple uniform demonstrating putting an oxygen mask on herself, soft cabin lighting. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 3,
+      "dosya": "gorseller/03.png",
+      "komut": "airplane flying high above clouds with a glowing altitude marker of 11 km and a large stopwatch counting 30 to 60 seconds. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 4,
+      "dosya": "gorseller/04.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans smiling dizzily with blurred vision effect, fingers fumbling with the yellow oxygen mask strap. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 5,
+      "dosya": "gorseller/05.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans wearing an oxygen mask, calmly placing a mask on a small child's face, both looking safe. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 6,
+      "dosya": "gorseller/06.png",
+      "komut": "close-up of a yellow airplane oxygen mask with a flat uninflated bag, gentle glowing particles showing oxygen flowing. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 7,
+      "dosya": "gorseller/07.png",
+      "komut": "airplane descending steeply but controlled through clouds toward a lower altitude, pilots in the cockpit wearing masks. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    },
+    {
+      "no": 8,
+      "dosya": "gorseller/08.png",
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans and the child relaxed in the cabin after landing, giving a thumbs up, window showing a sunny runway. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+    }
+  ]
+}
