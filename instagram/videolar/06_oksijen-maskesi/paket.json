@@ -35,12 +35,12 @@
     {
       "ekran": "Torba şişmeyebilir; oksijen yine de gelir. Maskeyi çek, ağzını ve burnunu kapat, normal nefes al.",
       "ses": "Torba şişmeyebilir; oksijen yine de gelir. Maskeyi çek, ağzını ve burnunu kapat, normal nefes al.",
-      "gorsel": "close-up of a yellow airplane oxygen mask with a flat uninflated bag, gentle glowing particles showing oxygen flowing"
+      "gorsel": "a yellow cup-shaped airplane oxygen mask with elastic strap and small clear plastic bag hanging from a thin tube under the cabin ceiling, close-up"
     },
     {
       "ekran": "Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
       "ses": "Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir.",
-      "gorsel": "airplane descending steeply but controlled through clouds toward a lower altitude, pilots in the cockpit wearing masks"
+      "gorsel": "white passenger jet airliner descending through clouds toward green land below, side view, wide shot"
     },
     {
       "ekran": "Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder.",
@@ -93,12 +93,12 @@
     {
       "no": 6,
       "dosya": "gorseller/06.png",
-      "komut": "close-up of a yellow airplane oxygen mask with a flat uninflated bag, gentle glowing particles showing oxygen flowing. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "a yellow cup-shaped airplane oxygen mask with elastic strap and small clear plastic bag hanging from a thin tube under the cabin ceiling, close-up. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 7,
       "dosya": "gorseller/07.png",
-      "komut": "airplane descending steeply but controlled through clouds toward a lower altitude, pilots in the cockpit wearing masks. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "white passenger jet airliner descending through clouds toward green land below, side view, wide shot. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 8,

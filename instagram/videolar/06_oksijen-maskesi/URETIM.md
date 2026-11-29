@@ -73,13 +73,13 @@ a friendly young adult with short dark curly hair, mustard-yellow hoodie and nav
 **06.png**: _Torba şişmeyebilir; oksijen yine de gelir. Maskeyi çek, ağzını ve burnunu kapat, normal nefes al._
 
 ```text
-close-up of a yellow airplane oxygen mask with a flat uninflated bag, gentle glowing particles showing oxygen flowing. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a yellow cup-shaped airplane oxygen mask with elastic strap and small clear plastic bag hanging from a thin tube under the cabin ceiling, close-up. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **07.png**: _Bu sırada pilotlar uçağı nefes alınabilecek bir yüksekliğe indirir._
 
 ```text
-airplane descending steeply but controlled through clouds toward a lower altitude, pilots in the cockpit wearing masks. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+white passenger jet airliner descending through clouds toward green land below, side view, wide shot. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **08.png**: _Bunu bilmeyen biri var mı? Uçağa binecek o arkadaşına gönder._
