@@ -27,7 +27,7 @@ Paragraflar arasındaki boş satırları silme. Tek MP3: `ses.mp3`.
 03. inside a snowy car, a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sleepy in the driver seat, faint grey haze filling the car
 04. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers kneeling behind a car in a blizzard clearing snow away from the exhaust pipe with hands
 05. car window opened a small crack with snowflakes drifting in, cozy dim interior light
-06. a car in deep snow with orange hazard lights blinking, snowplow headlights approaching in the distance
+06. a yellow snowplow truck with bright headlights driving along a snowy mountain road, snowflakes falling, dusk
 07. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing next to a snowy car giving a thumbs up
 
 ## 3. Instagram açıklaması

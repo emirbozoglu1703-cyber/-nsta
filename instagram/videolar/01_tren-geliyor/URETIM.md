@@ -28,7 +28,7 @@ Paragraflar arasındaki boş satırları silme. Tek MP3: `ses.mp3`.
 04. a big train smashing into a small red car on a railroad crossing, car parts and debris flying forward, dramatic action
 05. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers running diagonally away from the railroad tracks across grass, a train in the background, dynamic action pose, side view
 06. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing safely far from railroad tracks talking on a smartphone, calm, evening light
-07. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pointing at the viewer, friendly confident pose, simple railway background
+07. a red and white railroad crossing barrier lowered at sunset, a train passing in the background, warm light
 
 ## 3. Instagram açıklaması
 

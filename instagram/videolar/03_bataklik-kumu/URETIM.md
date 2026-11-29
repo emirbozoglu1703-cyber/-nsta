@@ -25,7 +25,7 @@ Paragraflar arasındaki boş satırları silme. Tek MP3: `ses.mp3`.
 01. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sinking knee-deep into wet quicksand near a river, surprised pose
 02. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers stuck waist-deep in a pool of quicksand, calm, swamp background
 03. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pulling one leg very hard out of quicksand, straining, dramatic angle
-04. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers flailing arms wildly in quicksand, sand and mud splashing
+04. wet sand and mud splashing up from a quicksand pool in a swamp, chaotic motion, dramatic light
 05. close-up of legs in dark blue jeans slowly wiggling inside wet quicksand, water seeping around them
 06. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers lying back on the surface of quicksand reaching for a tree root on solid ground
 07. a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sitting on solid ground next to a quicksand pool, relieved
