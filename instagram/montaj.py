@@ -206,15 +206,31 @@ def yer_tutucu(no, metin):
     return img
 
 
+UST_BOSLUK = 380  # başlığın altında kalması için görsel bu kadar aşağıdan başlar
+
+
+def yerlesim(img):
+    """Görseli başlığın altına yerleştirir: üstte görselin bulanık, koyulaştırılmış hali,
+    görsel UST_BOSLUK kadar aşağıda, üst kenarı yumuşak geçişli. Hareket payı için %12 büyük."""
+    GW, GH = int(W * 1.12), int(H * 1.12)
+    ust = int(UST_BOSLUK * 1.12)
+    on = img.resize((GW, int(img.height * GW / img.width)), Image.LANCZOS)
+    arka = img.resize((GW, GH), Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+    arka = Image.eval(arka, lambda v: int(v * 0.55))
+    maske = Image.new("L", on.size, 255)
+    md = ImageDraw.Draw(maske)
+    for yy in range(220):
+        md.line([(0, yy), (on.width, yy)], fill=int(255 * yy / 220))
+    arka.paste(on, (0, ust), maske)
+    return arka
+
+
 def arka_plan(klasor, no, metin):
     for uz in ("png", "jpg", "jpeg", "webp"):
         p = os.path.join(klasor, "gorseller", f"{no:02d}.{uz}")
         if os.path.exists(p):
             img = Image.open(p).convert("RGB")
-            # 9:16'ya doldur (gerekirse kırp)
-            oran = max(W * 1.12 / img.width, H * 1.12 / img.height)
-            img = img.resize((math.ceil(img.width * oran), math.ceil(img.height * oran)), Image.LANCZOS)
-            return img, True
+            return yerlesim(img), True
     img = yer_tutucu(no, metin)
     return img.resize((int(W * 1.12), int(H * 1.12))), False
 
