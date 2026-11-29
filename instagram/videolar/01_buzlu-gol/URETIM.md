@@ -49,7 +49,7 @@ a friendly young adult with short dark curly hair, mustard-yellow hoodie and nav
 **02.png**: _Bunun için tek bir kuralı aklına yaz: 1-10-1._
 
 ```text
-three large glowing ice-blue numbers floating above a frozen lake, 1 10 1 shapes made of ice blocks, dramatic light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a giant glowing stopwatch made of clear ice floating above a frozen lake at dusk, frost particles, dramatic light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **03.png**: _1 dakika: soğuk su şokuyla nefesin kesilir. Çırpınma, sadece nefesini kontrol et._

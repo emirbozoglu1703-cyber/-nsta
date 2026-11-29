@@ -39,7 +39,7 @@ VIDEOLAR = [
               f"{KARAKTER} breaking through thin ice on a frozen lake, splash of icy water, shocked face, winter forest"),
             S("Bunun için tek bir kuralı aklına yaz: 1-10-1.",
               "Bunun için tek bir kuralı aklına yaz: bir, on, bir.",
-              "three large glowing ice-blue numbers floating above a frozen lake, 1 10 1 shapes made of ice blocks, dramatic light"),
+              "a giant glowing stopwatch made of clear ice floating above a frozen lake at dusk, frost particles, dramatic light"),
             S("1 dakika: soğuk su şokuyla nefesin kesilir. Çırpınma, sadece nefesini kontrol et.",
               "[whispers] Bir dakika... soğuk su şokuyla nefesin kesilir. [calm] Çırpınma, sadece nefesini kontrol et.",
               f"{KARAKTER} in icy water up to the chest, eyes closed, slowly breathing, visible breath vapor, calm focus"),
