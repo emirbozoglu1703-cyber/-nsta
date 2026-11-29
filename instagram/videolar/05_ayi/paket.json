@@ -10,7 +10,7 @@
     {
       "ekran": "Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. Sakın!",
       "ses": "[whispers] Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. [shouting] Sakın!",
-      "gorsel": "a large brown bear standing on a forest path in the middle distance, a startled cartoon young man in a mustard-yellow hoodie with a backpack frozen in the foreground facing the bear, misty pine forest"
+      "gorsel": "first-person view along a misty pine forest trail, a large brown bear standing on the path ahead staring at the viewer, tense mood"
     },
     {
       "ekran": "Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir.",
@@ -30,7 +30,7 @@
     {
       "ekran": "Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
       "ses": "Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
-      "gorsel": "a brown bear on a forest trail seen from behind in the foreground, facing a cartoon young man in a mustard-yellow hoodie who looks at the bear with open palms and slowly steps backward, pine forest"
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with a backpack facing the viewer, palms open, carefully stepping backward on a pine forest trail, worried but calm face"
     },
     {
       "ekran": "Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı.",
@@ -68,7 +68,7 @@
     {
       "no": 1,
       "dosya": "gorseller/01.png",
-      "komut": "a large brown bear standing on a forest path in the middle distance, a startled cartoon young man in a mustard-yellow hoodie with a backpack frozen in the foreground facing the bear, misty pine forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "first-person view along a misty pine forest trail, a large brown bear standing on the path ahead staring at the viewer, tense mood. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 2,
@@ -88,7 +88,7 @@
     {
       "no": 5,
       "dosya": "gorseller/05.png",
-      "komut": "a brown bear on a forest trail seen from behind in the foreground, facing a cartoon young man in a mustard-yellow hoodie who looks at the bear with open palms and slowly steps backward, pine forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with a backpack facing the viewer, palms open, carefully stepping backward on a pine forest trail, worried but calm face. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 6,

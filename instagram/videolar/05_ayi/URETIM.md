@@ -43,7 +43,7 @@ Her komutla bir görsel üret ve `gorseller/` klasörüne numarasıyla kaydet (0
 **01.png**: _Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. Sakın!_
 
 ```text
-a large brown bear standing on a forest path in the middle distance, a startled cartoon young man in a mustard-yellow hoodie with a backpack frozen in the foreground facing the bear, misty pine forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+first-person view along a misty pine forest trail, a large brown bear standing on the path ahead staring at the viewer, tense mood. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **02.png**: _Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir._
@@ -67,7 +67,7 @@ a friendly young adult with short dark curly hair, mustard-yellow hoodie and nav
 **05.png**: _Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme._
 
 ```text
-a brown bear on a forest trail seen from behind in the foreground, facing a cartoon young man in a mustard-yellow hoodie who looks at the bear with open palms and slowly steps backward, pine forest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans with a backpack facing the viewer, palms open, carefully stepping backward on a pine forest trail, worried but calm face. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **06.png**: _Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı._
