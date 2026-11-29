@@ -55,7 +55,7 @@ x-ray style 3D illustration of a person's chest squeezed between two bodies, lun
 **03.png**: _Kollarını boksör gibi göğsünün önünde kilitle. Önünde nefes alacak bir boşluk kalır._
 
 ```text
-a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd holding forearms up in front of the chest like a boxer, a small glowing space in front of the chest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd with both forearms raised and locked together in front of his chest like a boxer guard, elbows together, fists near chin, determined face, people pressing around. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **04.png**: _Kalabalığa karşı durmaya çalışma. Akışla birlikte, çapraz şekilde kenara doğru ilerle._
@@ -73,7 +73,7 @@ side view of a crowd surging like a wave, a friendly young adult with short dark
 **06.png**: _Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru._
 
 ```text
-a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on the side on the ground in a curled fetal position, arms protecting the head, legs of people around. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on his side on a city street curled into a tight ball, knees pulled to chest, both arms wrapped around his head for protection, legs of a crowd around him, dramatic top light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **07.png**: _Ve bağırarak enerjini harcama. Nefesini sakla, sakin kal._

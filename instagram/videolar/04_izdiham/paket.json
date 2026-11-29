@@ -20,7 +20,7 @@
     {
       "ekran": "Kollarını boksör gibi göğsünün önünde kilitle. Önünde nefes alacak bir boşluk kalır.",
       "ses": "Kollarını boksör gibi göğsünün önünde kilitle. Önünde nefes alacak bir boşluk kalır.",
-      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd holding forearms up in front of the chest like a boxer, a small glowing space in front of the chest"
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd with both forearms raised and locked together in front of his chest like a boxer guard, elbows together, fists near chin, determined face, people pressing around"
     },
     {
       "ekran": "Kalabalığa karşı durmaya çalışma. Akışla birlikte, çapraz şekilde kenara doğru ilerle.",
@@ -35,7 +35,7 @@
     {
       "ekran": "Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru.",
       "ses": "[urgent] Düşersen hemen yan yat, cenin gibi kıvrıl, başını kollarınla koru.",
-      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on the side on the ground in a curled fetal position, arms protecting the head, legs of people around"
+      "gorsel": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on his side on a city street curled into a tight ball, knees pulled to chest, both arms wrapped around his head for protection, legs of a crowd around him, dramatic top light"
     },
     {
       "ekran": "Ve bağırarak enerjini harcama. Nefesini sakla, sakin kal.",
@@ -78,7 +78,7 @@
     {
       "no": 3,
       "dosya": "gorseller/03.png",
-      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd holding forearms up in front of the chest like a boxer, a small glowing space in front of the chest. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans in a tight crowd with both forearms raised and locked together in front of his chest like a boxer guard, elbows together, fists near chin, determined face, people pressing around. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 4,
@@ -93,7 +93,7 @@
     {
       "no": 6,
       "dosya": "gorseller/06.png",
-      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on the side on the ground in a curled fetal position, arms protecting the head, legs of people around. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
+      "komut": "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans lying on his side on a city street curled into a tight ball, knees pulled to chest, both arms wrapped around his head for protection, legs of a crowd around him, dramatic top light. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark"
     },
     {
       "no": 7,
