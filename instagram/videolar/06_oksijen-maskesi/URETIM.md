@@ -43,7 +43,7 @@ Her komutla bir görsel üret ve `gorseller/` klasörüne numarasıyla kaydet (0
 **01.png**: _Uçakta basınç düştü, maskeler önüne düştü. Yanında çocuğun var. Önce kime takarsın?_
 
 ```text
-airplane cabin with yellow oxygen masks dropped from the ceiling, a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans sitting next to a small child, alarmed faces. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+many yellow oxygen masks dangling from the ceiling of a passenger airplane cabin above empty blue seats, dramatic red warning light, tense mood. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **02.png**: _Anons hep aynı: önce kendinize. Bu bencillik değil, matematik._
@@ -55,7 +55,7 @@ a flight attendant in a simple uniform demonstrating putting an oxygen mask on h
 **03.png**: _On bir kilometre yükseklikte bilincin otuz saniye ile bir dakika arasında bulanabilir._
 
 ```text
-airplane flying high above clouds with a glowing altitude marker of 11 km and a large stopwatch counting 30 to 60 seconds. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
+a passenger jet flying extremely high above a sea of clouds, dark blue sky with faint stars, thin cold air, sense of great altitude. 3D animated cartoon still, stylized simple rounded shapes, soft clay-like materials, soft global illumination, vivid saturated colors, clean background, cinematic depth of field, vertical 9:16 composition, main action in the lower two thirds, calm empty area at the top for a title, no text, no letters, no logos, no watermark
 ```
 
 **04.png**: _En tehlikelisi şu: bunu fark etmezsin. Kendini iyi hissedersin ama parmakların maskeyi takamaz._
