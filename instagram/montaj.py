@@ -231,6 +231,43 @@ def ken_burns(img, ilerleme, yon):
     return img.resize((W, H), Image.BILINEAR, box=kutu)
 
 
+def vus_sesi(gecisler, toplam, yol, sr=44100):
+    """Sahne geçişlerine kısa, yumuşak bir 'vuş' (filtrelenmiş gürültü süpürmesi)."""
+    import numpy as np
+    iz = np.zeros(int((toplam + 1) * sr), dtype=np.float32)
+    rng = np.random.default_rng(7)
+    n = int(0.45 * sr)
+    zarf = np.sin(np.linspace(0, np.pi, n)) ** 2
+    for t in gecisler:
+        g = rng.standard_normal(n).astype(np.float32)
+        # basit alçak geçiren: kayan ortalama, pencere giderek daralır (yükselen ton)
+        cikti = np.empty(n, dtype=np.float32)
+        acc = 0.0
+        for k in range(n):
+            a = 0.02 + 0.25 * k / n
+            acc += a * (g[k] - acc)
+            cikti[k] = acc
+        bas = int(max(0, t - 0.25) * sr)
+        parca = cikti * zarf * 0.35
+        iz[bas:bas + n] += parca[: len(iz) - bas]
+    iz = np.clip(iz, -1, 1)
+    stereo = np.repeat((iz * 32767).astype(np.int16)[:, None], 2, axis=1)
+    import wave
+    with wave.open(yol, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes(stereo.tobytes())
+
+
+def vinyet():
+    kat = Image.new("L", (W // 4, H // 4), 0)
+    d = ImageDraw.Draw(kat)
+    d.ellipse([-W // 8, -H // 10, W // 4 + W // 8, H // 4 + H // 10], fill=255)
+    kat = kat.filter(ImageFilter.GaussianBlur(40)).resize((W, H))
+    siyah = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    alfa = kat.point(lambda v: int((255 - v) * 0.45))
+    siyah.putalpha(alfa)
+    return siyah
+
+
 def altyazi_karesi(kelimeler, simdi):
     """Konuşulan bölümü 2 satırlık parçalar halinde, söylenen kelime sarı."""
     f = YAZI(66)
@@ -316,11 +353,16 @@ def montaj(klasor, cikti_dizin):
     ad = f"{paket['no']}_{paket['slug']}" + ("_onizleme" if onizleme else "")
     hedef = os.path.join(cikti_dizin, ad + ".mp4")
     ses_girdi = ["-f", "lavfi", "-t", f"{toplam:.2f}", "-i", "anullsrc=r=44100:cl=stereo"] if onizleme else ["-i", ses]
+    vus = os.path.join(cikti_dizin, ad + "_vus.wav")
+    vus_sesi([a for a, b in zamanlar[1:]], toplam, vus)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                           "-r", str(FPS), "-i", "-", *ses_girdi, "-map", "0:v", "-map", "1:a",
+                           "-r", str(FPS), "-i", "-", *ses_girdi, "-i", vus,
+                           "-filter_complex", "[1:a]aformat=channel_layouts=stereo,apad[s];[s][2:a]amix=inputs=2:duration=first:normalize=0[a]",
+                           "-map", "0:v", "-map", "[a]",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                           "-c:a", "aac", "-b:a", "192k", "-af", "apad", "-shortest", "-movflags", "+faststart", hedef],
+                           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", hedef],
                           stdin=subprocess.PIPE)
+    golge = vinyet()
     kare_sayisi = int(toplam * FPS)
     for n in range(kare_sayisi):
         t = n / FPS
@@ -328,7 +370,14 @@ def montaj(klasor, cikti_dizin):
         a, b = zamanlar[i]
         ilerleme = min(1.0, max(0.0, (t - a) / max(0.1, b - a)))
         img, kel = sahneler[i]
-        kare = ken_burns(img, ilerleme, i).convert("RGBA")
+        kare = ken_burns(img, ilerleme, i)
+        vurus = max(0.0, 1 - (t - a) / 0.35) if i > 0 else 0.0
+        if vurus > 0:
+            z = 1 + 0.06 * vurus * vurus
+            ox, oy = (W - W / z) / 2, (H - H / z) / 2
+            kare = kare.resize((W, H), Image.BILINEAR, box=(ox, oy, W - ox, H - oy))
+        kare = kare.convert("RGBA")
+        kare.alpha_composite(golge)
         # sahne geçişinde kısa beyaz parlama yerine yumuşak geçiş: önceki sahneden 0.2 sn karışım
         if i > 0 and t - a < 0.2:
             onceki = ken_burns(sahneler[i - 1][0], 1.0, i - 1).convert("RGBA")
@@ -340,6 +389,7 @@ def montaj(klasor, cikti_dizin):
             kare.convert("RGB").save(os.path.join(cikti_dizin, ad + "_kapak.jpg"), quality=92)
     ff.stdin.close()
     ff.wait()
+    os.remove(vus)
     return hedef, toplam, eksik, onizleme
 
 
