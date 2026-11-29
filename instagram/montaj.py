@@ -93,12 +93,12 @@ def satir_kelimeleri(satirlar, hiza):
 
 # ---------------- çizim ----------------
 def golgeli_yazi(kat, xy, metin, f, renk, kontur=8, golge=10, anchor="ma"):
-    """Kalın siyah kontur + yumuşak düşen gölge."""
+    """Kontursuz yazı, altında yumuşak, dağınık gölge (çerçeve yok)."""
     g = Image.new("RGBA", kat.size, (0, 0, 0, 0))
     ImageDraw.Draw(g).text((xy[0] + golge * 0.4, xy[1] + golge), metin, font=f, fill=(0, 0, 0, 200),
-                           stroke_width=kontur + 4, stroke_fill=(0, 0, 0, 200), anchor=anchor)
+                           stroke_width=kontur + 6, stroke_fill=(0, 0, 0, 170), anchor=anchor)
     kat.alpha_composite(g.filter(ImageFilter.GaussianBlur(golge * 0.8)))
-    ImageDraw.Draw(kat).text(xy, metin, font=f, fill=renk, stroke_width=kontur, stroke_fill=SIYAH, anchor=anchor)
+    ImageDraw.Draw(kat).text(xy, metin, font=f, fill=renk, anchor=anchor)
 
 
 def sigdir(metin, yap, en, ilk, alt):
@@ -122,19 +122,15 @@ def baslik_katmani(kapak, serit=True):
     kat = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     y = 92
     f = sigdir(kapak["ust"], BASLIK, W - 140, 76, 44)
-    golgeli_yazi(kat, (W // 2, y), kapak["ust"], f, BEYAZ, kontur=6, golge=8)
+    golgeli_yazi(kat, (W // 2, y), kapak["ust"], f, BEYAZ, kontur=0, golge=6)
     y += int(f.size * 1.32)
     for satir in kapak["ana"]:
         f = sigdir(satir, BASLIK, W - 100, 156, 80)
-        golgeli_yazi(kat, (W // 2, y), satir, f, SARI, kontur=9, golge=12)
+        golgeli_yazi(kat, (W // 2, y), satir, f, SARI, kontur=0, golge=8)
         y += int(f.size * 1.16)
     if serit:
-        f = sigdir(kapak["serit"], SERIT, W - 220, 52, 34)
-        en = f.getlength(kapak["serit"]) + 80
-        x0, y0 = (W - en) / 2, y + 26
-        d = ImageDraw.Draw(kat)
-        d.rounded_rectangle([x0, y0, x0 + en, y0 + 92], radius=46, fill=KIRMIZI, outline=BEYAZ, width=5)
-        d.text((W / 2, y0 + 47), kapak["serit"], font=f, fill=BEYAZ, anchor="mm")
+        f = sigdir(kapak["serit"], SERIT, W - 200, 46, 32)
+        golgeli_yazi(kat, (W // 2, y + 20), kapak["serit"], f, BEYAZ, kontur=0, golge=5)
     return kat
 
 
@@ -153,11 +149,11 @@ def isaret_katmani(tur, olcek):
     lw = max(6, int(r * 0.2))
     if tur == "!":
         uc = [(c, c - r), (c + r * 1.05, c + r * 0.85), (c - r * 1.05, c + r * 0.85)]
-        d.polygon(uc, fill=SARI, outline=SIYAH, width=max(4, lw // 2))
+        d.polygon(uc, fill=SARI)
         d.line([(c, c - r * 0.45), (c, c + r * 0.3)], fill=SIYAH, width=lw)
         d.ellipse([c - lw * 0.6, c + r * 0.48, c + lw * 0.6, c + r * 0.48 + lw * 1.2], fill=SIYAH)
         return kat
-    d.ellipse([c - r, c - r, c + r, c + r], fill=YESIL if tur == "ok" else KIRMIZI, outline=BEYAZ, width=max(5, lw // 2))
+    d.ellipse([c - r, c - r, c + r, c + r], fill=YESIL if tur == "ok" else KIRMIZI)
     if tur == "ok":
         d.line([(c - r * 0.48, c + r * 0.02), (c - r * 0.12, c + r * 0.38), (c + r * 0.52, c - r * 0.36)],
                fill=BEYAZ, width=lw, joint="curve")
@@ -200,14 +196,14 @@ def altyazi_karesi(parcalar, simdi, f):
     gd = ImageDraw.Draw(gol)
     xx = x
     for m in metin:
-        gd.text((xx + 4, 138), m, font=f, fill=(0, 0, 0, 210), stroke_width=14, stroke_fill=(0, 0, 0, 210), anchor="ls")
+        gd.text((xx + 2, 136), m, font=f, fill=(0, 0, 0, 190), stroke_width=8, stroke_fill=(0, 0, 0, 150), anchor="ls")
         xx += f.getlength(m) + bosluk
     kat.alpha_composite(gol.filter(ImageFilter.GaussianBlur(7)))
     d = ImageDraw.Draw(kat)
     for k, m in zip(aktif, metin):
         okunuyor = k["start"] - 0.03 <= simdi
         renk = SARI if okunuyor and simdi < k["end"] + 0.08 else BEYAZ
-        d.text((x, 130), m, font=f, fill=renk, stroke_width=10, stroke_fill=SIYAH, anchor="ls")
+        d.text((x, 130), m, font=f, fill=renk, anchor="ls")
         x += f.getlength(m) + bosluk
     # parça ilk geldiğinde küçük bir zıplama
     yas = simdi - aktif[0]["start"]
