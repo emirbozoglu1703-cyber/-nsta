@@ -1,0 +1,59 @@
+{
+ "no": "02",
+ "slug": "geri-akinti",
+ "kapak": {
+  "ust": "AKINTI SENİ ÇEKİYOR!",
+  "ana": [
+   "SAKIN KIYIYA",
+   "YÜZME!"
+  ],
+  "serit": "ÇOĞU KİŞİ TAM TERSİNİ YAPIYOR"
+ },
+ "satirlar": [
+  {
+   "ses": "Denizdesin ve bir anda kıyıdan uzaklaştığını fark ettin. Bu bir geri akıntı.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers swimming in turquoise sea being pulled away from a sandy beach, strong water current lines, worried",
+   "isaret": null
+  },
+  {
+   "ses": "Geri akıntı saniyede iki metreyi aşabilir. Olimpik bir yüzücüden bile hızlı.",
+   "sahne": "aerial top view of a sandy beach with a dark narrow rip current channel cutting through the white waves",
+   "isaret": null
+  },
+  {
+   "ses": "Kıyıya doğru yüzersen akıntıyla savaşırsın ve dakikalar içinde yorulursun.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers exhausted swimming hard toward the beach but not moving, splashing water",
+   "isaret": "x"
+  },
+  {
+   "ses": "Akıntılar genelde dardır. Kıyıya paralel, yana doğru yüz.",
+   "sahne": "aerial top view of a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers swimming parallel to the beach out of a dark rip current channel",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Akıntıdan çıkınca çapraz şekilde kıyıya dön.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers swimming diagonally toward a sunny beach, calm water",
+   "isaret": null
+  },
+  {
+   "ses": "Yoruldun mu? Sırtüstü yat, suyun üstünde kal ve el sallayıp yardım iste.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers floating on the back in the sea waving one arm for help, lifeguard tower in the distance",
+   "isaret": null
+  },
+  {
+   "ses": "Yaz gelmeden bunu denize giden arkadaşına gönder.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing on a sunny beach giving a thumbs up",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Denizde birden kıyıdan uzaklaşıyorsan bu bir geri akıntı 🌊 Kıyıya doğru yüzme, yorulursun! Kıyıya paralel yüz, akıntıdan çıkınca çapraz dön. Yorulursan sırtüstü yat ve el salla ✋",
+ "etiketler": [
+  "deniz",
+  "akıntı",
+  "hayattaKalma",
+  "yaz"
+ ],
+ "kaynak": [
+  "NOAA, National Weather Service: Rip Current Safety (hız 8 ft/s'ye kadar, kıyıya paralel yüz)"
+ ]
+}

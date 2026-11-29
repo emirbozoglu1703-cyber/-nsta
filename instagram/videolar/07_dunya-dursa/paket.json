@@ -1,0 +1,60 @@
+{
+ "no": "07",
+ "slug": "dunya-dursa",
+ "kapak": {
+  "ust": "DÜNYA BİR SANİYELİĞİNE",
+  "ana": [
+   "DÖNMEYİ",
+   "BIRAKSA?"
+  ],
+  "serit": "HERKES UÇARDI"
+ },
+ "satirlar": [
+  {
+   "ses": "Dünya kendi etrafında dönüyor ve biz bunu hiç hissetmiyoruz.",
+   "sahne": "planet earth glowing in space spinning, sun rim light, stars, epic",
+   "isaret": null
+  },
+  {
+   "ses": "Ama ekvatorda saatte bin altı yüz kilometreden hızlı gidiyoruz. Bir yolcu uçağından hızlı.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing on top of a giant globe at the equator, motion speed lines, a jet airliner flying behind",
+   "isaret": null
+  },
+  {
+   "ses": "Dünya bir anda dursaydı, biz durmazdık.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers flying off the ground sideways through the air, motion blur, city street",
+   "isaret": "!"
+  },
+  {
+   "ses": "Ekvatordaki her şey; insanlar, arabalar, binalar doğuya doğru fırlardı.",
+   "sahne": "a city where cars, trees and houses are flying sideways through the air, chaos, dramatic",
+   "isaret": null
+  },
+  {
+   "ses": "Hava da durmazdı. Ses hızından hızlı rüzgârlar her şeyi süpürürdü.",
+   "sahne": "gigantic storm wind sweeping across the ocean, huge waves, dark clouds, extreme",
+   "isaret": null
+  },
+  {
+   "ses": "İyi haber: Dünya'nın bir anda durması fiziksel olarak mümkün değil.",
+   "sahne": "planet earth calm and peaceful in space, blue and green, soft light",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Sence bu hızı neden hissetmiyoruz? Yorumlara yaz.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers lying on grass at night looking up at the stars",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Dünya bir anda dursa ne olur? 🌍 Ekvatorda saatte ~1.670 km hızla gidiyoruz, bir yolcu uçağından hızlı! Dünya dursa biz durmazdık 😳 Neden bu hızı hissetmiyoruz? Yorumlara yaz 👇",
+ "etiketler": [
+  "bilim",
+  "uzay",
+  "dünya",
+  "neOlurdu"
+ ],
+ "kaynak": [
+  "NASA: Dünya ekvatorda ~1.670 km/sa döner; ses hızı deniz seviyesinde ~1.235 km/sa",
+  "NASA Ask an Astrophysicist: 'What would happen if the Earth stopped spinning?'"
+ ]
+}

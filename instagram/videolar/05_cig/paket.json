@@ -1,0 +1,60 @@
+{
+ "no": "05",
+ "slug": "cig",
+ "kapak": {
+  "ust": "ÇIĞ GELİYOR!",
+  "ana": [
+   "YÜZER GİBİ",
+   "ÇIRPIN!"
+  ],
+  "serit": "İLK 15 DAKİKA HAYATİ"
+ },
+ "satirlar": [
+  {
+   "ses": "Kayak yaparken arkandan bir gürültü geldi. Çığ!",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers skiing on a snowy mountain slope, a huge white avalanche cloud rushing down behind",
+   "isaret": null
+  },
+  {
+   "ses": "Önce kaçmayı dene: aşağı değil, çığın kenarına doğru, yana kay.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers skiing sideways across the slope away from the avalanche path, dynamic",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Çığ seni yakaladıysa yüzer gibi kollarını çırp, yüzeyde kalmaya çalış.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers tumbling inside rushing snow making swimming motions with the arms",
+   "isaret": null
+  },
+  {
+   "ses": "Kar durmak üzereyken bir elini yüzünün önüne koy. Nefes alacağın bir boşluk açarsın.",
+   "sahne": "close-up of a faceless cartoon head in a ski helmet under snow with one hand cupped in front of the face, small air pocket, blue light",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Diğer kolunu yukarı doğru it. Kurtarıcılar seni görebilir.",
+   "sahne": "a single gloved arm sticking straight up out of fresh snow on a mountain slope",
+   "isaret": null
+  },
+  {
+   "ses": "Gömülenler ilk on beş dakikada bulunursa çoğu kurtulur. Bu yüzden kayağa asla yalnız gitme.",
+   "sahne": "rescuers with long probes searching an avalanche field, mountains, sunny",
+   "isaret": null
+  },
+  {
+   "ses": "Kayak sezonu geliyor; bunu gidecek arkadaşına gönder.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers riding a ski lift over snowy mountains, waving",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Çığ geliyorsa aşağı değil yana kaç ❄️ Yakalandıysan yüzer gibi çırpın, kar dururken elini yüzünün önüne koy, diğer kolunu yukarı it. İlk 15 dakika hayati!",
+ "etiketler": [
+  "kayak",
+  "çığ",
+  "kış",
+  "hayattaKalma"
+ ],
+ "kaynak": [
+  "Brugger ve ark., 'Field data on avalanche victims' (Resuscitation 2001): ilk 15 dakikada çıkarılanların ~%90'ı hayatta",
+  "Avalanche Canada / Colorado Avalanche Information Center: hava cebi, kol yukarı, yüzme hareketi"
+ ]
+}

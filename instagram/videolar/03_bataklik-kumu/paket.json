@@ -1,0 +1,59 @@
+{
+ "no": "03",
+ "slug": "bataklik-kumu",
+ "kapak": {
+  "ust": "BATAKLIK KUMUNA BATTIN!",
+  "ana": [
+   "SAKIN",
+   "ÇIRPINMA!"
+  ],
+  "serit": "BİLİM AÇIKLIYOR"
+ },
+ "satirlar": [
+  {
+   "ses": "Yürürken bir anda ayakların kuma gömülmeye başladı. Bu bataklık kumu!",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sinking knee-deep into wet quicksand near a river, surprised pose",
+   "isaret": null
+  },
+  {
+   "ses": "İyi haber: filmlerdeki gibi tamamen yutulmazsın. Vücudun kumdan hafif, en fazla beline kadar batarsın.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers stuck waist-deep in a pool of quicksand, calm, swamp background",
+   "isaret": null
+  },
+  {
+   "ses": "Kötü haber: ayağını hızla çekmeye çalışırsan, kum seni bir arabayı kaldıracak kadar güçlü tutar.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pulling one leg very hard out of quicksand, straining, dramatic angle",
+   "isaret": "x"
+  },
+  {
+   "ses": "Çırpınmak kumun suyunu dışarı iter ve seni daha da sıkıştırır.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers flailing arms wildly in quicksand, sand and mud splashing",
+   "isaret": "x"
+  },
+  {
+   "ses": "Yapman gereken: bacaklarını yavaşça oynat ki aralara su girsin.",
+   "sahne": "close-up of legs in dark blue jeans slowly wiggling inside wet quicksand, water seeping around them",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Sonra sırtüstü yaslan, ağırlığını yay ve yavaşça sağlam zemine doğru kay.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers lying back on the surface of quicksand reaching for a tree root on solid ground",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Bunu biliyor muydun? Yorumlara yaz.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sitting on solid ground next to a quicksand pool, relieved",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Bataklık kumu seni filmlerdeki gibi yutamaz: vücudun kumdan hafif, en fazla beline kadar batarsın 🏜️ Ama ayağını zorla çekmek bir araba kaldırmak kadar güç ister! Yavaşça bacaklarını oynat, sırtüstü yaslan, kay ✅",
+ "etiketler": [
+  "bilim",
+  "bataklıkKumu",
+  "hayattaKalma",
+  "ilginçBilgiler"
+ ],
+ "kaynak": [
+  "Khaldoun, Kessler ve ark., 'Liquefaction of quicksand under stress', Nature 437 (2005): insan tamamen batmaz, ayağı 1 cm/sn çekmek ~10⁶ N (orta boy bir arabayı kaldırmak kadar) kuvvet ister"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "no": "10",
+ "slug": "can-yelegi",
+ "kapak": {
+  "ust": "UÇAK SUYA İNİYOR!",
+  "ana": [
+   "CAN YELEĞİNİ",
+   "İÇERİDE ŞİŞİRME!"
+  ],
+  "serit": "HAYAT KURTARAN KURAL"
+ },
+ "satirlar": [
+  {
+   "ses": "Uçak denize iniş yapacak. Herkes can yeleğini giydi.",
+   "sahne": "airplane cabin full of fully clothed cartoon passengers wearing yellow life vests, tense, warning lights",
+   "isaret": null
+  },
+  {
+   "ses": "Ve birçok kişi yeleği hemen şişiriyor. Bu ölümcül bir hata olabilir.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pulling the red inflation tab of a yellow life vest inside an airplane cabin",
+   "isaret": "x"
+  },
+  {
+   "ses": "Kabine su dolarsa şişmiş yelek seni tavana doğru iter. Kapıya dalıp yüzemezsin.",
+   "sahne": "flooded airplane cabin interior half under water, yellow life vest floating against the ceiling, dramatic",
+   "isaret": null
+  },
+  {
+   "ses": "1996'da denize inen bir uçakta, yeleğini içeride şişiren yolcular bu yüzden dışarı çıkamadı.",
+   "sahne": "a passenger jet broken in shallow turquoise sea water near a beach, aftermath, somber",
+   "isaret": null
+  },
+  {
+   "ses": "Kural basit: yeleği giy, ama ancak uçaktan çıkınca şişir.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing at an open airplane emergency exit door above water pulling the red tab of a yellow life vest",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Uçuş görevlileri bunu her uçuşta bu yüzden tekrar ediyor.",
+   "sahne": "a flight attendant in uniform demonstrating a yellow life vest in an airplane aisle",
+   "isaret": null
+  },
+  {
+   "ses": "Uçağa binecek o arkadaşına gönder.",
+   "sahne": "a passenger jet taking off into a sunset sky",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Uçak suya inecekse can yeleğini giy ama içeride şişirme! ✈️🌊 Kabine su dolarsa şişmiş yelek seni tavana iter, kapıya yüzemezsin. Ancak uçaktan çıkınca şişir ✅",
+ "etiketler": [
+  "uçak",
+  "canYeleği",
+  "uçuşGüvenliği",
+  "bilgi"
+ ],
+ "kaynak": [
+  "Ethiopian Airlines 961, 23 Kasım 1996, Komorlar: yeleğini kabinde şişiren yolcular su dolunca sıkıştı (Aviation Safety Network)",
+  "Uçak emniyet kartları: 'Inflate only after leaving the aircraft'"
+ ]
+}

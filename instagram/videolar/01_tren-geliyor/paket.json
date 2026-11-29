@@ -1,0 +1,59 @@
+{
+ "no": "01",
+ "slug": "tren-geliyor",
+ "kapak": {
+  "ust": "ARABAN RAYDA KALDI!",
+  "ana": [
+   "TRENE DOĞRU",
+   "KOŞ!"
+  ],
+  "serit": "SADECE BİRKAÇ SANİYEN VAR"
+ },
+ "satirlar": [
+  {
+   "ses": "Araban hemzemin geçitte stop etti. Ve tren geliyor!",
+   "sahne": "a small red car stalled on a railroad level crossing at dusk, bright headlight of a big train approaching on the rails, tense wide angle",
+   "isaret": null
+  },
+  {
+   "ses": "İlk iş: motoru zorlamayı bırak ve hemen arabadan in.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers jumping out of the open door of a small red car standing on railroad tracks, urgent action pose",
+   "isaret": null
+  },
+  {
+   "ses": "Ama sakın trenin gittiği yöne koşma!",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers running along the railroad tracks directly in front of a huge approaching train, low angle",
+   "isaret": "x"
+  },
+  {
+   "ses": "Tren arabaya çarpınca, araba ve parçalar trenin gittiği yöne savrulur.",
+   "sahne": "a big train smashing into a small red car on a railroad crossing, car parts and debris flying forward, dramatic action",
+   "isaret": null
+  },
+  {
+   "ses": "Sen trenin geldiği yöne doğru, raylardan çapraz uzaklaş.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers running diagonally away from the railroad tracks across grass, a train in the background, dynamic action pose, side view",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Güvendeysen 112'yi ara ve geçidin yerini söyle.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing safely far from railroad tracks talking on a smartphone, calm, evening light",
+   "isaret": null
+  },
+  {
+   "ses": "Bunu bilmeyen bir arkadaşına gönder. Bir gün hayatını kurtarabilir.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pointing at the viewer, friendly confident pose, simple railway background",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Araban rayda stop etti ve tren geliyor 🚆 İçgüdün ileri kaç diyor ama tam tersi! Çarpmada araba ve parçalar trenin gittiği yöne savrulur. Trenin geldiği yöne doğru, raylardan çapraz uzaklaş ✅",
+ "etiketler": [
+  "tren",
+  "hemzeminGeçit",
+  "hayattaKalma",
+  "bilgi"
+ ],
+ "kaynak": [
+  "Operation Lifesaver (ABD demiryolu güvenliği): 'Get out, get away… run toward the train at a 45-degree angle'"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "no": "04",
+ "slug": "pilot-bayildi",
+ "kapak": {
+  "ust": "PİLOT BAYILDI!",
+  "ana": [
+   "UÇAĞI SEN",
+   "İNDİREBİLİR MİSİN?"
+  ],
+  "serit": "GERÇEKTEN OLDU"
+ },
+ "satirlar": [
+  {
+   "ses": "Küçük bir uçaktasın ve pilot bir anda bayıldı. Uçağı kullanabilecek tek kişi sensin.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sitting in the cockpit of a small propeller airplane, shocked, the pilot slumped unconscious in the next seat",
+   "isaret": null
+  },
+  {
+   "ses": "Önce panik yapma. Uçak bir süre kendi kendine düz uçabilir.",
+   "sahne": "a small white propeller airplane flying straight above fluffy clouds, golden sunlight",
+   "isaret": null
+  },
+  {
+   "ses": "Kumandadaki konuşma düğmesine bas ve üç kez Mayday de.",
+   "sahne": "close-up of a gloved hand pressing the push-to-talk button on an airplane control yoke, aviation headset",
+   "isaret": null
+  },
+  {
+   "ses": "Kanalı değiştirmeyi biliyorsan acil durum frekansı yüz yirmi bir virgül beş.",
+   "sahne": "close-up of a glowing aircraft radio panel with green digital display, cockpit at dusk",
+   "isaret": null
+  },
+  {
+   "ses": "Bir hava trafik kontrolörü seni adım adım yönlendirir.",
+   "sahne": "air traffic control tower at an airport at sunset, radar screens glowing inside",
+   "isaret": null
+  },
+  {
+   "ses": "2022'de Florida'da hiç uçuş bilmeyen bir yolcu, kontrolörün sesiyle uçağı piste indirdi.",
+   "sahne": "a small white propeller airplane landing safely on an airport runway, wheels touching down, sunset",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Sence sen indirebilir miydin? Yorumlara yaz.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers wearing an aviation headset in a cockpit giving a thumbs up",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Pilot bayılırsa ✈️ Konuşma düğmesine bas, Mayday de. Kanal bilmiyorsan acil frekans 121.5! 2022'de Florida'da uçuş bilmeyen bir yolcu, kontrolörün yönlendirmesiyle uçağı indirdi 🛬",
+ "etiketler": [
+  "uçak",
+  "pilot",
+  "havacılık",
+  "gerçekOlay"
+ ],
+ "kaynak": [
+  "121.5 MHz: uluslararası havacılık acil durum frekansı (ICAO)",
+  "10 Mayıs 2022, Cessna 208, Palm Beach Uluslararası Havalimanı: yolcu Darren Harrison, kontrolör Robert Morgan'ın yönlendirmesiyle indi (CNN, NBC)"
+ ]
+}

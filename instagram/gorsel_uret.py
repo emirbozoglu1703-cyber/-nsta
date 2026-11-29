@@ -29,10 +29,10 @@ PARALEL = int(os.environ.get("HORDE_PARALEL", "3"))
 BASLIK = {"Content-Type": "application/json", "apikey": ANAHTAR,
           "Client-Agent": "reels-maker:1.0:anon", "User-Agent": "Mozilla/5.0 reels-maker"}
 
-TARZ = ("3D animated cartoon movie still, pixar style, stylized rounded shapes, soft clay materials, "
-        "soft global illumination, vivid saturated colors, cinematic lighting, depth of field, high quality, detailed")
+TARZ = ("3D render, simple stylized low poly toy style, smooth matte plastic materials, clean minimal shapes, "
+        "soft shadows, dramatic cinematic lighting, high contrast, vivid saturated colors, mobile game art, sharp focus")
 NEGATIF = ("text, letters, words, watermark, logo, signature, realistic photo, photograph, deformed, ugly, "
-           "extra limbs, extra fingers, bad anatomy, blurry, lowres, nsfw")
+           "extra limbs, extra fingers, bad anatomy, blurry, lowres, nsfw, nude, naked, shirtless, bare skin, face details, eyes, mouth, realistic skin, anime, 2d, sketch")
 kilit = threading.Lock()
 
 
@@ -41,15 +41,8 @@ def istek(yol, govde=None):
     return json.load(urllib.request.urlopen(r, timeout=90))
 
 
-KARAKTER = "a friendly young adult with short dark curly hair, mustard-yellow hoodie and navy jeans"
-
-
-def sd_komutu(gorsel):
-    """SDXL komutun başındakine ağırlık verir: önce aksiyon, karakterin kıyafeti sonda."""
-    if KARAKTER in gorsel:
-        gorsel = gorsel.replace(KARAKTER + "'s", "a cartoon young man's").replace(KARAKTER, "a cartoon young man")
-        gorsel += ", the young man has short dark curly hair and wears a mustard-yellow hoodie and navy jeans"
-    return gorsel
+def sd_komutu(sahne):
+    return sahne
 
 
 def uret(komut, tohum):
@@ -108,7 +101,7 @@ def main():
         for i, s in enumerate(paket["satirlar"]):
             hedef = os.path.join(klasor, "gorseller", f"{i + 1:02d}.jpg")
             if not glob.glob(os.path.join(klasor, "gorseller", f"{i + 1:02d}.*")):
-                isler.append((hedef, sd_komutu(s["gorsel"]), int(paket["no"]) * 100 + i))
+                isler.append((hedef, sd_komutu(s["sahne"]), int(paket["no"]) * 100 + i))
     print(f"{len(isler)} görsel üretilecek ({PARALEL} paralel, model {MODEL})", flush=True)
     with ThreadPoolExecutor(PARALEL) as ex:
         sonuc = list(ex.map(lambda a: is_yap(*a), isler))

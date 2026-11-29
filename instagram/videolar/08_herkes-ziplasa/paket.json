@@ -1,0 +1,60 @@
+{
+ "no": "08",
+ "slug": "herkes-ziplasa",
+ "kapak": {
+  "ust": "8 MİLYAR İNSAN",
+  "ana": [
+   "AYNI ANDA",
+   "ZIPLASA?"
+  ],
+  "serit": "SONUÇ ŞAŞIRTIYOR"
+ },
+ "satirlar": [
+  {
+   "ses": "Dünyadaki herkes aynı yere toplanıp aynı anda zıplasa ne olur?",
+   "sahne": "a gigantic crowd of thousands of fully clothed cartoon people in colorful hoodies jumping at the same time on a wide plain, aerial view",
+   "isaret": null
+  },
+  {
+   "ses": "Sekiz milyar insan yaklaşık beş yüz milyon ton eder.",
+   "sahne": "a giant balance scale with a huge pile of tiny fully clothed cartoon people on one side",
+   "isaret": null
+  },
+  {
+   "ses": "Çok gibi geliyor ama Dünya bundan on trilyon kat daha ağır.",
+   "sahne": "planet earth enormous in space next to a tiny speck of people, scale comparison",
+   "isaret": null
+  },
+  {
+   "ses": "Hep birlikte zıplasak Dünya bir atomun genişliği kadar bile kıpırdamazdı.",
+   "sahne": "planet earth in space completely still, tiny glowing atom icon beside it",
+   "isaret": "!"
+  },
+  {
+   "ses": "Asıl sorun zıplamak değil, sonrası: sekiz milyar kişi aynı anda evine dönmeye çalışırdı.",
+   "sahne": "a gigantic traffic jam of cars and buses on highways stretching to the horizon, chaos",
+   "isaret": null
+  },
+  {
+   "ses": "Yollar, yiyecek, su... Zıplamak zararsızdı ama dönüş tam bir felaket olurdu.",
+   "sahne": "empty supermarket shelves and crowded streets, chaotic city, dramatic light",
+   "isaret": "x"
+  },
+  {
+   "ses": "Sen bu zıplamaya katılır mıydın? Yorumlara yaz.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers jumping happily in the air, bright blue sky",
+   "isaret": null
+  }
+ ],
+ "aciklama": "8 milyar insan aynı anda zıplasa? 🌍 Dünya bizden 10 trilyon kattan ağır, bir atom kadar bile kıpırdamaz. Asıl felaket sonrası: herkes aynı anda eve dönmeye çalışır 😅",
+ "etiketler": [
+  "bilim",
+  "neOlurdu",
+  "dünya",
+  "ilginçBilgiler"
+ ],
+ "kaynak": [
+  "Randall Munroe, 'What If?' — Everybody Jump (xkcd)",
+  "Dünya'nın kütlesi ~5,97×10²⁴ kg (NASA); 8 milyar × ~62 kg ≈ 5×10¹¹ kg"
+ ]
+}

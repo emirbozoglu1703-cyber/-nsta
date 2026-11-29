@@ -1,0 +1,59 @@
+{
+ "no": "06",
+ "slug": "karda-mahsur",
+ "kapak": {
+  "ust": "KARDA MAHSUR KALDIN!",
+  "ana": [
+   "EGZOZU",
+   "KONTROL ET!"
+  ],
+  "serit": "SESSİZ TEHLİKE"
+ },
+ "satirlar": [
+  {
+   "ses": "Kar fırtınasında yolda mahsur kaldın. Araban gömülüyor, dışarısı eksi on beş.",
+   "sahne": "a car buried in deep snow on a mountain road at night during a blizzard, headlights glowing",
+   "isaret": null
+  },
+  {
+   "ses": "Isınmak için motoru çalıştırdın. Ama arkada çok tehlikeli bir şey var.",
+   "sahne": "rear view of a car with its exhaust pipe completely buried in snow, night blizzard, ominous",
+   "isaret": null
+  },
+  {
+   "ses": "Egzoz karla tıkanırsa karbonmonoksit arabanın içine dolar. Kokusu yok, rengi yok.",
+   "sahne": "inside a snowy car, a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sleepy in the driver seat, faint grey haze filling the car",
+   "isaret": "!"
+  },
+  {
+   "ses": "İlk iş: dışarı çık ve egzozun etrafındaki karı temizle.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers kneeling behind a car in a blizzard clearing snow away from the exhaust pipe with hands",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Motoru saatte sadece on dakika çalıştır ve camı birazcık arala.",
+   "sahne": "car window opened a small crack with snowflakes drifting in, cozy dim interior light",
+   "isaret": null
+  },
+  {
+   "ses": "Arabadan uzaklaşma. Fırtınada seni bulmalarını araba kolaylaştırır.",
+   "sahne": "a car in deep snow with orange hazard lights blinking, snowplow headlights approaching in the distance",
+   "isaret": null
+  },
+  {
+   "ses": "Kışın yola çıkan birine bunu mutlaka gönder.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers standing next to a snowy car giving a thumbs up",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Karda mahsur kaldıysan motoru çalıştırmadan önce egzozu kontrol et 🚗❄️ Tıkalı egzoz, kokusuz karbonmonoksiti içeri doldurur. Saatte 10 dakika çalıştır, camı arala, arabadan ayrılma.",
+ "etiketler": [
+  "kış",
+  "kar",
+  "karbonmonoksit",
+  "araba"
+ ],
+ "kaynak": [
+  "CDC, 'Winter Weather: Stay Safe in Your Car' ve NWS kış güvenliği: egzozu temizle, motoru saatte ~10 dk çalıştır, camı arala, araçta kal"
+ ]
+}

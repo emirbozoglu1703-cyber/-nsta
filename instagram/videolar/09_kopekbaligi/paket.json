@@ -1,0 +1,59 @@
+{
+ "no": "09",
+ "slug": "kopekbaligi",
+ "kapak": {
+  "ust": "KÖPEKBALIĞI SALDIRDI!",
+  "ana": [
+   "BURNUNA DEĞİL",
+   "GÖZÜNE VUR!"
+  ],
+  "serit": "UZMANLAR ANLATIYOR"
+ },
+ "satirlar": [
+  {
+   "ses": "Denizde bir köpekbalığı sana doğru geliyor.",
+   "sahne": "underwater view of a big shark swimming toward a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers snorkeling, blue ocean, tense",
+   "isaret": null
+  },
+  {
+   "ses": "Ona dön ve sakın sırtını dönme. Köpekbalıkları genelde arkadan ya da alttan yaklaşır.",
+   "sahne": "underwater, a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers facing a shark calmly, keeping eye contact",
+   "isaret": null
+  },
+  {
+   "ses": "Çılgınca çırpınma; bu seni yaralı bir av gibi gösterir.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers splashing wildly at the sea surface, water spray everywhere",
+   "isaret": "x"
+  },
+  {
+   "ses": "Saldırırsa elindeki her şeyle karşılık ver.",
+   "sahne": "underwater, a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers pushing a shark away with a snorkel and swim fin, action",
+   "isaret": null
+  },
+  {
+   "ses": "Burun yerine gözlere ve solungaçlara vur. En hassas yerleri buralar.",
+   "sahne": "close-up of a shark's eye and gill slits underwater, dramatic lighting",
+   "isaret": "ok"
+  },
+  {
+   "ses": "Köpekbalıkları çoğu zaman insanı başka bir av sanır ve direnç görünce vazgeçer.",
+   "sahne": "a shark swimming away into the deep blue ocean, sun rays from above",
+   "isaret": null
+  },
+  {
+   "ses": "Denizde en çok neden korkarsın? Yorumlara yaz.",
+   "sahne": "a fully clothed cartoon man with a smooth faceless round white head, wearing an orange hoodie, dark blue jeans and sneakers sitting on a sunny beach looking at the sea",
+   "isaret": null
+  }
+ ],
+ "aciklama": "Köpekbalığı saldırırsa 🦈 Sırtını dönme, çılgınca çırpınma. Karşılık ver: burun yerine göz ve solungaçlara! Çoğu zaman direnç görünce vazgeçer.",
+ "etiketler": [
+  "köpekbalığı",
+  "deniz",
+  "hayattaKalma",
+  "okyanus"
+ ],
+ "kaynak": [
+  "Florida Museum of Natural History, International Shark Attack File: 'hit the eyes and gills, the most sensitive areas'"
+ ]
+}
