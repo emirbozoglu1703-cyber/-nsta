@@ -200,7 +200,7 @@ VIDEOLAR = [
         "satirlar": [
             S("Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. Sakın!",
               "[whispers] Yürüyüştesin ve yirmi metre ilerde bir boz ayı belirdi. İçgüdün kaç diyor. [shouting] Sakın!",
-              f"forest trail, {KARAKTER} with a backpack frozen in place, a large brown bear standing on the path ahead, misty pine forest"),
+              "a large brown bear standing on a forest path in the middle distance, a startled cartoon young man in a mustard-yellow hoodie with a backpack frozen in the foreground facing the bear, misty pine forest"),
             S("Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir.",
               "Boz ayı saatte elli kilometreye yakın hızla koşabilir. Kaçarsan seni av sanabilir.",
               "a brown bear running fast through a forest with motion blur, a glowing speedometer showing about 50 km/h"),
@@ -212,7 +212,7 @@ VIDEOLAR = [
               f"{KARAKTER} standing still with open hands, speaking calmly toward a curious brown bear at a distance, soft forest light"),
             S("Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
               "Yüzün ayıya dönük, yavaşça yana doğru geri çekil. Ona sırtını dönme.",
-              f"{KARAKTER} stepping slowly backward and sideways on a forest trail, facing a brown bear, glowing footprints showing the path"),
+              "a brown bear on a forest trail seen from behind in the foreground, facing a cartoon young man in a mustard-yellow hoodie who looks at the bear with open palms and slowly steps backward, pine forest"),
             S("Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı.",
               "Ayı yaklaşırsa kollarını aç, kendini büyük göster. Yanında ayı spreyi varsa tam zamanı.",
               f"{KARAKTER} raising arms wide holding the backpack overhead to look bigger, a can of bear spray on the belt"),
